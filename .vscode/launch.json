@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Capture Data",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\src\\capture_data.py",
+      "args": ["--label", "hello"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Preprocess Data",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\src\\preprocess_data.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Train Model",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\src\\train_model.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Real-Time Detection",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}\\src\\real_time_detection.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
